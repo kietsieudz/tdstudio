@@ -1,21 +1,21 @@
 {
   "android": {
-    "version": "1.0.5",
+    "version": "1.0.6",
     "url": "https://thanhdi.com/tai-game/android",
-    "apk": "https://github.com/kietsieudz/ban-cai-vu-tru-chi-chu/releases/download/v1.0.5/Vu-Tru-Chi-Chu_1.0.5.apk",
-    "notes": "Nạp thẻ ngay trong game (QR), giao diện chọn máy chủ và đăng ký mới, sửa tụt FPS ở Bản đồ kho báu",
+    "apk": "https://github.com/kietsieudz/ban-cai-vu-tru-chi-chu/releases/download/v1.0.6/Vu-Tru-Chi-Chu_1.0.6.apk",
+    "notes": "Trang trí mùa Đông (chim cánh cụt, cây thông đèn), tượng TOP thu nhỏ trong Sảnh Vinh Danh",
     "batBuoc": false,
-    "sha256": "34fc2d12df406004b388e7a3023cbc6e0b3106a8966e43bc770542e1ca9e3435",
-    "ky": "jugaIwP3ZYZCfc2E6n5O5BkAEtU+SiVw8xNK2TxoPvzvP8ta8CQFw0saDW6BZJm4PICxzI0VHnG0yIu/+Od1RnF4XTPQ5mX8d2MmnlGUzIUsP4RDrEJ1FHUUc/JEhIEoDtCBU3mYcJwcwTthOf4Juhsjv5CXnK04elPpFZkeH6SB3E2hosg3LgOMi7H7HtjXmtenE8XSB1MZOFCI3P/VIkH5k6K5ruNgzlG7LRg0xIRdgbLsR3maMA4GGFJVwhmMRe1wGVfraMA7hy9PvPH4JWolJcB0BZDVnb+NGOKZT3QrwcJkM+nCi/x9UI4edSX2+QS/wuuY0m75TUrsHnHhGg=="
+    "sha256": "9deed859bc16215da6fcf00cfc67cf2d59895adf6c7cbe35269f791f0c98eff6",
+    "ky": "wJlLLyCPqh5el7v00oxitBs2cNvEfuQfJ9U0G0smIlUzT10Wu+RSqc0jNcSeS9oQyrYjjBv26nCgkixsQgPcpXH89dJ7c5YoDBnvIIFjvzGiA9p+UvT/tDVyPl1k6Vv8EqdKTGbjYIQ+mJTTf5m1jws2MWqPRrPied7jd2lq1tWA76VX3x475PIAz7ldkIpf5MBMZYl87jEldiTsYg8T6zca+FcrlAXHR+Lw+acnJoB7w4XbLs94fm00q1fJRicMQb1HYzjHRk4/+dwRMb/F4WF5NZrMfYvHqZ+eyVYzzPKYxDAL/ZV1y/D0hf04f4ykndKvkLd67/yMCM/4y8Xh8w=="
   },
   "windows": {
-    "version": "1.0.5",
+    "version": "1.0.6",
     "url": "https://thanhdi.com/tai-game/pc",
-    "zip": "https://github.com/kietsieudz/ban-cai-vu-tru-chi-chu/releases/download/v1.0.5/Vu-Tru-Chi-Chu_pc_1.0.5.zip",
-    "notes": "Nạp thẻ ngay trong game (QR), giao diện chọn máy chủ và đăng ký mới, sửa tụt FPS ở Bản đồ kho báu",
+    "zip": "https://github.com/kietsieudz/ban-cai-vu-tru-chi-chu/releases/download/v1.0.6/Vu-Tru-Chi-Chu_pc_1.0.6.zip",
+    "notes": "Trang trí mùa Đông (chim cánh cụt, cây thông đèn), tượng TOP thu nhỏ trong Sảnh Vinh Danh",
     "batBuoc": false,
-    "sha256": "23ab12e9c8fc7a4cca6fd28b7c52112aa8dbf492b8cff888138ef23f460fb514",
-    "ky": "yeaQAUWrOqClUkFqKclfNZZ+yh88p4/cwG6T3O4jSt6mr7pL3w8LfmuGPMasgRRlGcR308bkLRtYVhsanVm1q+mLrI8czpJdCruRCk5vPi1qLhwPLe0eit3uWI1QCkdbaeVMMN4sdnZJPxnjFHaG/kTYo6UZTbcM7dC1JgyD/isrTzLfwj0ZEYdKKythA7Vk5EJbYI79F5PbBGbXfcVY9rPCejWHkVfGS6XM09HTo+lnFu088o0WSv+ZSlEx/G17JMCw1MyOGTZvBdujtFKoWYJ+hjqecyyia9wXobm3pwFOE9z4lIHFq9E943BeCUQDDffGM+iK5hdLNMf52cDarg=="
+    "sha256": "ebd7c3999f651de8c5073cf2b4ce029f64498f0e8c26dae9d994817fb6bfdad0",
+    "ky": "JcIlvt5QPArw7w0P3m35lALBgKWwdV81DHUE4aui0O+H1ID2tgkK2R5kXeeTRuqXwqaAG45lOnaTMn7FULYrhncYBf2P5Jq24GSAXR3Fvboj5Sf1KbdoS4JzB0iHjfvFMEq2TX0gURb3bRAkRBz4/ckWhxqZngd5BOmhoUd1mdJVO9BWTONMdxzpJ0l67qrTmdrfJpERGP4efJ6VpunJfNTimKbbDSZozMNm4+1vUf0ZBIMfc/RwAfPH7ZNFHzEpCT4VRr4yzGdwlLAY1QF0gSmIdGAnO7+vtCt9c1tn3TlQYjcRVFhac7dIeBSY7iGcfJQJDUaNLMPoZuZJYkTk9A=="
   },
   "ios": {
     "version": "1.0.0",
