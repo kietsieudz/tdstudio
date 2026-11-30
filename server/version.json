@@ -1,21 +1,21 @@
 {
   "android": {
-    "version": "1.0.6",
+    "version": "1.0.7",
     "url": "https://thanhdi.com/tai-game/android",
-    "apk": "https://github.com/kietsieudz/ban-cai-vu-tru-chi-chu/releases/download/v1.0.6/Vu-Tru-Chi-Chu_1.0.6.apk",
-    "notes": "Trang trí mùa Đông (chim cánh cụt, cây thông đèn), tượng TOP thu nhỏ trong Sảnh Vinh Danh",
+    "apk": "https://github.com/kietsieudz/ban-cai-vu-tru-chi-chu/releases/download/v1.0.7/Vu-Tru-Chi-Chu_1.0.7.apk",
+    "notes": "Rương trong nhà hiển thị dạng lưới khi bật Túi đồ dạng lưới",
     "batBuoc": false,
-    "sha256": "9deed859bc16215da6fcf00cfc67cf2d59895adf6c7cbe35269f791f0c98eff6",
-    "ky": "wJlLLyCPqh5el7v00oxitBs2cNvEfuQfJ9U0G0smIlUzT10Wu+RSqc0jNcSeS9oQyrYjjBv26nCgkixsQgPcpXH89dJ7c5YoDBnvIIFjvzGiA9p+UvT/tDVyPl1k6Vv8EqdKTGbjYIQ+mJTTf5m1jws2MWqPRrPied7jd2lq1tWA76VX3x475PIAz7ldkIpf5MBMZYl87jEldiTsYg8T6zca+FcrlAXHR+Lw+acnJoB7w4XbLs94fm00q1fJRicMQb1HYzjHRk4/+dwRMb/F4WF5NZrMfYvHqZ+eyVYzzPKYxDAL/ZV1y/D0hf04f4ykndKvkLd67/yMCM/4y8Xh8w=="
+    "sha256": "ccdc777b1c910458f3942b1b1c604300fc96e60431ca182dd993a55b0375715e",
+    "ky": "NAdSxNaochxsgcVxwTX4LxxctkxekAVDZRPSPjCUfOkygF+H5mOiJXQPnziQVtxK5l7YdsJvnBy7V7JRatjg60/mvxDa8caG4HfiQbcoh1DO/g10/7PpJO9/rp7+0czPcq4Pk8l/wtDABN4zX8OjOoccUUP+BYgue1TcS9fsCnh1pDg9/dzNbvsJPgco+Omx9YJVatq1AXNmBio8SXaUNRfgioh0cmjgfSiYJGw6kgee3V+PqPeQD1E/2x59DR/n6O0e6bqjnPiB7u2mPVctutUjcJRDQO06CV+2XCxZlG7FOhe0VfqccoRGOZBEjL5jzNfLoTmd5CtpI2WKzazYdQ=="
   },
   "windows": {
-    "version": "1.0.6",
+    "version": "1.0.7",
     "url": "https://thanhdi.com/tai-game/pc",
-    "zip": "https://github.com/kietsieudz/ban-cai-vu-tru-chi-chu/releases/download/v1.0.6/Vu-Tru-Chi-Chu_pc_1.0.6.zip",
-    "notes": "Trang trí mùa Đông (chim cánh cụt, cây thông đèn), tượng TOP thu nhỏ trong Sảnh Vinh Danh",
+    "zip": "https://github.com/kietsieudz/ban-cai-vu-tru-chi-chu/releases/download/v1.0.7/Vu-Tru-Chi-Chu_pc_1.0.7.zip",
+    "notes": "Rương trong nhà hiển thị dạng lưới khi bật Túi đồ dạng lưới",
     "batBuoc": false,
-    "sha256": "ebd7c3999f651de8c5073cf2b4ce029f64498f0e8c26dae9d994817fb6bfdad0",
-    "ky": "JcIlvt5QPArw7w0P3m35lALBgKWwdV81DHUE4aui0O+H1ID2tgkK2R5kXeeTRuqXwqaAG45lOnaTMn7FULYrhncYBf2P5Jq24GSAXR3Fvboj5Sf1KbdoS4JzB0iHjfvFMEq2TX0gURb3bRAkRBz4/ckWhxqZngd5BOmhoUd1mdJVO9BWTONMdxzpJ0l67qrTmdrfJpERGP4efJ6VpunJfNTimKbbDSZozMNm4+1vUf0ZBIMfc/RwAfPH7ZNFHzEpCT4VRr4yzGdwlLAY1QF0gSmIdGAnO7+vtCt9c1tn3TlQYjcRVFhac7dIeBSY7iGcfJQJDUaNLMPoZuZJYkTk9A=="
+    "sha256": "2e655ea77a60d04ece74ffe1b5d8d78f05df267917c0b6991a979a87ee184ef5",
+    "ky": "G3woYqNvhaiQgikkcCgrKFwywIcL7UCeEv/I0SKGSRqjV3RGnO2YJGcrvhatiF4ZWpDqqciYL9q20FkqzGH1EWjVYnSnLFcxShrXQOMiWsea08mVa+IJtwDDU7noaHWYT3F3Pb3I7weEBxj1BF08otRy4jWszdzLuisjOrzYILvzAf2mbTnHAubnl5yvz2KyVkd4RdSGuIRqeqJP/dTCD+utXy0c0aa5nVKAkiOuoqRlUOrWglR7xEknDRjEgiuXysg6o9s8GnIZMdvROa6l7351+y8V6zv+RUNi+PduZaDDPAXqZb+C/w+la2NH3aXEB6192SLXOxvHKHsjjKcPOw=="
   },
   "ios": {
     "version": "1.0.0",
