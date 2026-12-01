@@ -1,21 +1,21 @@
 {
   "android": {
-    "version": "1.0.8",
+    "version": "1.0.9",
     "url": "https://thanhdi.com/tai-game/android",
-    "apk": "https://github.com/kietsieudz/ban-cai-vu-tru-chi-chu/releases/download/v1.0.8/Vu-Tru-Chi-Chu_1.0.8.apk",
-    "notes": "Thêm linh vật nhắc hỗ trợ: hướng dẫn hỏi đáp qua chat web và báo lỗi ở ThanhDi.Com",
+    "apk": "https://github.com/kietsieudz/ban-cai-vu-tru-chi-chu/releases/download/v1.0.9/Vu-Tru-Chi-Chu_1.0.9.apk",
+    "notes": "Thêm ô nhập mã giới thiệu khi nạp thẻ và xem mã giới thiệu của mình",
     "batBuoc": false,
-    "sha256": "d8b6025ad2d6abb2d4ba6df824fe519c954c302f33d478bf7b368b1766dcc0f6",
-    "ky": "KVtaWFAUgqNF9TqpCxyqo7m5Vk7kfz8lgw3VXivoYJoUhhKf4pi3dkwyuxOmV5lOhznihmUFz4lSj4gpaMO/PHJJjtv+lBL9u4Tjq8ddkNwwufrsu6hWrXKD0czRC64qSYEqQYvk21QFx4TkZcXSe002/txlqqXT0Uuh87fov/j70DLj/ZuNyGXuhHG1noeWSipKLQElE1aoYoqYl/jucUkwaBBH+l5IOtmPrSPLLxr30LjAF7H0/PjArxbcx+18BMxRIWirYjpUOuJAAECejnwopEIp1I14wxO3h6JBe9JpLhpUzDnUZB2f1n/Z0JRmqiiLA49ZitLrSB3fJIH3cg=="
+    "sha256": "6c531c9489f9a6582f3026ec2f8dfa280fcbe9feb3275efad8447d2d13654447",
+    "ky": "wWvUDl4TnIrMNniK3LLn+H0ha2T4HBdckGrRNigvJq0Z1hxjjfpyy6DSpEjy4qcvIp8WwNvJ+eyhlpyqEzSAVZ1bvK5qhB2NohFrqZV9HHZSHNmOz//TagQdVoc8i/Zvu4+MHVCK9opBhUKCjbPLe+nMVR5I04oBNFZXEevMV8h5CAyS1cARyQReD1etmjGPSp3ys3QEhkXiyzsrIc1X8ls7BhS+FT/4PL2efx5wERseQpF+LF+q18jymOZgtkfAJfjhb9U6yieQCpXDDaShs/6AzmL9qmYT720HpRptHDDD3ptU+O+0PSlOonrCDr07jl+aO0m+W+FE29/vBojyAw=="
   },
   "windows": {
-    "version": "1.0.8",
+    "version": "1.0.9",
     "url": "https://thanhdi.com/tai-game/pc",
-    "zip": "https://github.com/kietsieudz/ban-cai-vu-tru-chi-chu/releases/download/v1.0.8/Vu-Tru-Chi-Chu_pc_1.0.8.zip",
-    "notes": "Thêm linh vật nhắc hỗ trợ: hướng dẫn hỏi đáp qua chat web và báo lỗi ở ThanhDi.Com",
+    "zip": "https://github.com/kietsieudz/ban-cai-vu-tru-chi-chu/releases/download/v1.0.9/Vu-Tru-Chi-Chu_pc_1.0.9.zip",
+    "notes": "Thêm ô nhập mã giới thiệu khi nạp thẻ và xem mã giới thiệu của mình",
     "batBuoc": false,
-    "sha256": "56243b1b65c4e984f25d30a644256b3a9e9ad8b90cd61dd9f3797599ed6a8bc1",
-    "ky": "IlJyi70RQJf8XHmOMnco62CO9Dme47GlF+pbIQH02M8DyOlmS/60mpKeVbfB4LqAY2zMvmE3q8Ch5T6cxHnLvcIS3K7uwC2zpYAWUiJoRdzoOfXb3GcSGsJFjXuFVeLPdKR6p+vLtjsOMuBhd8PPOd+KOhHbqHTBMRqOAOTY91KUCNo8g30d9CdAPEnz16sA8/jHhijf421dBhn9ChKXaQ37uYRKxonhO/Pm1EYIxMLTlZ7emq8PzkZijvlj4wYnXnGQUDlZgobWXVjyx6gA75X5I1etVO5sh8/cd+MG/VbwCM36O6Y8Cic8TKJj10ZdbFMHJVHwvQc0vHPh3pK6WQ=="
+    "sha256": "8fc74b30b917e888eea40426c056aa17f04190bdf8236171e633d1b85c010df9",
+    "ky": "AXxkHmvwO28syziilIFjWbf5n0lJknlhDVLF+bTh5Y2e0uiWs9yh+fPlEC1v58DUIiZ8V9SE8SQ4ca6Gvy8EBUk6adXLcByje4wuq5emZKFwO/vNVOIk22yu1vdublZDI3JyaaKsRl+1fwYhHUkSkZ1u4KYow3e3ienQYCZpifG8e1aVuTxmCGFliLBBbCwdgfzJkQCr8r9XkIwB080WyVKyi9gdGfFkevgQiXN0LX/p8/Q4UyK7Cb5Ej5TQ61bMbg4DyaAYWauwBA5p5Q9aO7I8ln1RLOyZLCnGy9bEdFsFVO9BrYwyUuqm8suWyDY9SYuCHAJlY8XdrvafGK+K3w=="
   },
   "ios": {
     "version": "1.0.0",
