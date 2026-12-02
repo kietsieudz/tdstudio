@@ -1,0 +1,12 @@
+{
+  "name": "Nro_Top_Down",
+  "short_name": "Nro_Top_Down",
+  "start_url": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    { "src": "TemplateData/icon.png", "sizes": "256x256", "type": "image/png" }
+  ]
+}
