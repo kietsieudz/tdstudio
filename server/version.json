@@ -1,21 +1,21 @@
 {
   "android": {
-    "version": "1.0.10",
+    "version": "1.0.11",
     "url": "https://thanhdi.com/tai-game/android",
-    "apk": "https://github.com/kietsieudz/ban-cai-vu-tru-chi-chu/releases/download/v1.0.10/Vu-Tru-Chi-Chu_1.0.10.apk",
-    "notes": "Sửa lỗi bản web không vào được Tab 2, tối ưu trang nạp",
+    "apk": "https://github.com/kietsieudz/ban-cai-vu-tru-chi-chu/releases/download/v1.0.11/Vu-Tru-Chi-Chu_1.0.11.apk",
+    "notes": "Xe hơi lái mượt hơn: tự lên/xuống bậc, vệt bánh xe. Tàu bay mùa đông. Sửa lỗi nhỏ.",
     "batBuoc": false,
-    "sha256": "cd16d9ff99d00fafee78739b0ff8391471c4083e93798de0ea10c32da6e3101b",
-    "ky": "Lxfr6+Rj8oV8YobGDlUmTETS3mYTEy6wHSH8JvWfFkd4YwMYh6KhCvxKefOxeb5BbK8+Mvlv/BqbF+Nqg7ZVOD5GvrBKJURH2K9DEBgVA5Mf+02iuCaAVLz3E6S84z5KEzPjsKeUjhJFMYPlVLc6fjqwwTjx9bylOC0xtEctH7qGOltd02RJpO+91tyCmtYakq4Pt6p8ttrbeJz9eMFjVo39SY1D0eZUr9eQrOEtauB25O/KqEXsOvEZ/zJHSsZqCOuAXNCYhwgzh/j36icetf74RuUwr2qioaysA4gnZyuKPeF+oOKmPeUYhF6E7rdieUEVrBRTQrzD2KRfwy6tHw=="
+    "sha256": "5b3ccdaa0ade8d15362183e542e6cc55e63665e08e588f84d11129b1750f0de6",
+    "ky": "N8b3/0V6SdByzd9JLj343va0lKMZsY8raPgdDAPzWNGWPRHkCNR0TwZnU2aik8IHNB3mtEYL1XZWFD+XdVf2i+qbtGWDgCJBbB5TRxRIwbnjmfhVlq0cil0m1/oCpYgCXqSbD+7shppdwA0be+zoAeCdC52vmeI4autvM9KywSikhIi5m3Qv/9dcTQRclOPmJ+HY9oSe3CzxDmEvwSKJuC/G4HupFm7Rn0Zszur7ar2bnhBOSBarqtiMXn1B1a6qsvM+oKtGw4dlveMrjSVqIy/cGkeNBvqG61kD/JQTuzvPR67ORhA5qq9QZBMV+ww5TMfAZasV00uSAC0bzJTrTA=="
   },
   "windows": {
-    "version": "1.0.10",
+    "version": "1.0.11",
     "url": "https://thanhdi.com/tai-game/pc",
-    "zip": "https://github.com/kietsieudz/ban-cai-vu-tru-chi-chu/releases/download/v1.0.10/Vu-Tru-Chi-Chu_pc_1.0.10.zip",
-    "notes": "Sửa lỗi bản web không vào được Tab 2, tối ưu trang nạp",
+    "zip": "https://github.com/kietsieudz/ban-cai-vu-tru-chi-chu/releases/download/v1.0.11/Vu-Tru-Chi-Chu_pc_1.0.11.zip",
+    "notes": "Xe hơi lái mượt hơn: tự lên/xuống bậc, vệt bánh xe. Tàu bay mùa đông. Sửa lỗi nhỏ.",
     "batBuoc": false,
-    "sha256": "0df86ae08d14bb2187e3ceaedc08c833e4e3a283975ae49ff2aa6caf99b4e699",
-    "ky": "ivP8wOr2p7yPH8MWn9i3jJOlHREqr20QrsGjuxRH4GTgcKXFAG2b315pT6qd9qZqgDx60nnLbHZzjXxxBHBYj31eZGs6KC7LsxHK6emAcg7Dcz51W8qkjgrmYE/3ts23WEQhqdEqieVckIoVj00OLEDHgIImsxQrM/ErEDuhp7BjV7QqWQrG1U2vFAvnxf6PFDLtWf1J6knmtYHSTiM9k6otixOg5/wbbfEVU/wWMmMhWNFvkTUsw6qVUR7rhBPosrUGLW6IXKnSKz+NFXMDxKSfLnhqmGAPCgR3dvFnO/KOwvQdiqKgM9lqzd6KJ6zazzy2kWJZvBssbmJRGfrJEw=="
+    "sha256": "4fc10cbc19de789fdeceb351db422ab3c6a5fd76723fd8f6352d87e47ac19435",
+    "ky": "ZYJlUEPV+9luehAzhhZADyBxuMFdLH/vV3vTd0yxcLunJPSxrR7cHWYz9ESit0W2Z4dzEzrJ4OHn5RPtQISW1CJ2fdragb7Q1m9C5QqwW9v8SQjK0gkkLjZM8/JC7umkCIbZzq388bLCtCkJVnn7YwbMkIPli24P/CZSSnHlJ/OWfkBWfixdYGDQSFimKlFailId9tfGc3PHc5wiK0G18RPNzbUNfrdXUoTIwW4nmKjAM3Fyd/Xq6mVIu8zNCHCu4CzDhla4RWC6BUZborICchV+p4ibLnIzVqLra17oO9o63mGqg04Ae12pLMcFowoIg/YFa1apB5GOQApng+6ZCg=="
   },
   "ios": {
     "version": "1.0.0",
