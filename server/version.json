@@ -9,13 +9,13 @@
     "ky": "N8b3/0V6SdByzd9JLj343va0lKMZsY8raPgdDAPzWNGWPRHkCNR0TwZnU2aik8IHNB3mtEYL1XZWFD+XdVf2i+qbtGWDgCJBbB5TRxRIwbnjmfhVlq0cil0m1/oCpYgCXqSbD+7shppdwA0be+zoAeCdC52vmeI4autvM9KywSikhIi5m3Qv/9dcTQRclOPmJ+HY9oSe3CzxDmEvwSKJuC/G4HupFm7Rn0Zszur7ar2bnhBOSBarqtiMXn1B1a6qsvM+oKtGw4dlveMrjSVqIy/cGkeNBvqG61kD/JQTuzvPR67ORhA5qq9QZBMV+ww5TMfAZasV00uSAC0bzJTrTA=="
   },
   "windows": {
-    "version": "1.0.11",
+    "version": "1.0.12",
     "url": "https://thanhdi.com/tai-game/pc",
-    "zip": "https://github.com/kietsieudz/ban-cai-vu-tru-chi-chu/releases/download/v1.0.11/Vu-Tru-Chi-Chu_pc_1.0.11.zip",
-    "notes": "Xe hơi lái mượt hơn: tự lên/xuống bậc, vệt bánh xe. Tàu bay mùa đông. Sửa lỗi nhỏ.",
+    "zip": "https://github.com/kietsieudz/ban-cai-vu-tru-chi-chu/releases/download/v1.0.12/Vu-Tru-Chi-Chu_pc_1.0.12.zip",
+    "notes": "Nút lên xe hơi tròn, đặt cạnh nút đậu.",
     "batBuoc": false,
-    "sha256": "4fc10cbc19de789fdeceb351db422ab3c6a5fd76723fd8f6352d87e47ac19435",
-    "ky": "ZYJlUEPV+9luehAzhhZADyBxuMFdLH/vV3vTd0yxcLunJPSxrR7cHWYz9ESit0W2Z4dzEzrJ4OHn5RPtQISW1CJ2fdragb7Q1m9C5QqwW9v8SQjK0gkkLjZM8/JC7umkCIbZzq388bLCtCkJVnn7YwbMkIPli24P/CZSSnHlJ/OWfkBWfixdYGDQSFimKlFailId9tfGc3PHc5wiK0G18RPNzbUNfrdXUoTIwW4nmKjAM3Fyd/Xq6mVIu8zNCHCu4CzDhla4RWC6BUZborICchV+p4ibLnIzVqLra17oO9o63mGqg04Ae12pLMcFowoIg/YFa1apB5GOQApng+6ZCg=="
+    "sha256": "ac116175496c554ab7dbd1f2f2284ef14eb9ae7723bb913e8ae3e4832c64b799",
+    "ky": "aOpaAt7jb5QIrZm1aKZk3rt5k94dM2WuGRREplyYFma96Gc6tQghllpVc6wJLK9JE5tzMe9ma9vaclVnmwcOMY0bc8wasRcpV39yeuxb8MZ+F0zGk7YjYg3yFbdiKEvQrauL7HiDpdKV3aSgnWG5+NecUIDGh4SJXuTeyFt6eOvr5kgjlI93lPX+8mhMGlxy0hcxoOMIbyyrNQrbM3sia/VaaB9Yce/UsADxMlVBdr2AVHE797LSbWsM3H6b59d6M1/0LBCtFWpYJDLzhp9bxJI3H3OOSOnvzUzNRr/oaeaQPlFtWFygyfSNNSD/ZQBwMDQzDw6+To1cTY1zdycKMA=="
   },
   "ios": {
     "version": "1.0.0",
